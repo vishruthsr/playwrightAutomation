@@ -1,4 +1,5 @@
 git clone [https://github.com/vishruthsr/playwrightAutomation.git](https://github.com/vishruthsr/playwrightAutomation.git)
+
 cd playwrightAutomation
 
 npm install
