@@ -10,7 +10,7 @@ class ViewOrderPage
     }
 
     async orderIdCheck(orderId)
-    {
+    { 
         const summaryOrderId = await this.summaryPageOrderId.textContent();//summary page order id store it in summaryOrderId
         expect (orderId.includes(summaryOrderId)).toBeTruthy(); //assertion to check if summaryOrderId is same as orderId
         //await page.pause();
